@@ -1,0 +1,4 @@
+gene sets: MSigDB Hallmark v2023.2.Hs (gseapy)
+sizes: {'hypoxia': 189, 'ros': 45, 'oxphos': 182, 'glycolysis': 195}
+n=292 deaths=175
+clinical=['age', 'grade_high', 'stage']

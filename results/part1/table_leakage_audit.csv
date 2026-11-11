@@ -1,0 +1,4 @@
+pipeline,mean,std
+CLIN only,0.629,0.043
+"CLIN+top-K genomic, selection inside folds (proper)",0.616,0.034
+"CLIN+top-K genomic, selection on all patients (LEAKY)",0.655,0.035

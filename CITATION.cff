@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "HGSOC-Oxygen-Survival-ML"
+authors:
+  - family-names: Sukkuea
+    given-names: Arsanchai
+    affiliation: "Walailak University"
+  - family-names: Kimseng
+    given-names: Rungruadee
+    affiliation: "University of Kentucky"
+  - family-names: Rattanapan
+    given-names: Yanisa
+    affiliation: "Walailak University"
+    email: yanisa.rt@wu.ac.th
+repository-code: "https://github.com/arsanchai-su/HGSOC-Oxygen-Survival-ML"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Tumour Hypoxia, Oxidative Stress and Genomic Instability as Survival Predictors in High-Grade Serous Ovarian Cancer: A Leakage-Audited Explainable Machine-Learning Study"
+  authors:
+    - family-names: Sukkuea
+      given-names: Arsanchai
+    - family-names: Kimseng
+      given-names: Rungruadee
+    - family-names: Rattanapan
+      given-names: Yanisa
+  journal: "Oxygen"
+  year: 2026
