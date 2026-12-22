@@ -10,3 +10,4 @@ statsmodels
 matplotlib
 openpyxl
 gseapy
+pyreadr
